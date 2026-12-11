@@ -85,7 +85,7 @@ const caseStudies = {
     summary:
       "Redesigned and built a custom photography portfolio using modular PHP shortcodes, camera viewfinder HUD overlays, and smooth scrolling.",
     deliverables: [
-      "VARENO-inspired camera viewfinder HUD hero with mouse-tracking telemetry",
+      "Camera viewfinder HUD hero with mouse-tracking telemetry",
       "Custom site pre-loader and responsive Elementor/PHP header & footer architecture",
       "3D interactive gallery cards and mobile layout optimization"
     ],
