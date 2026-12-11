@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juls Ramos — Web Developer &amp; UI Builder</title>
+  <meta name="description" content="Portfolio of Mark Julian Ramos — Web Developer specializing in WordPress architecture, custom front-end interactions, and technical SEO." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        <span>juls<span class="muted">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Switch theme">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">☾</span>
+        </button>
+        <a href="#contact" class="btn btn-sm">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="reveal">
+        <div class="status-pill">
+          <span class="pulse"></span>
+          Available for freelance &amp; web builds
+        </div>
+        <h1>
+          Crafting fast, interactive websites &amp; <span class="gradient-text">custom web architectures.</span>
+        </h1>
+        <p class="hero-sub">
+          I'm <strong>Mark Julian "Juls" Ramos</strong>, a Web Developer based in Metro Manila. I build custom WordPress systems, front-end micro-interactions, and search-engineered web portals that convert.
+        </p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-primary">Explore 6 Live Builds</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Profile ↗</a>
+        </div>
+      </div>
+
+      <!-- Tech Stack Logo Strip -->
+      <div id="stack" class="logo-strip-wrap reveal">
+        <span class="strip-label">Tools &amp; Technologies I Build With</span>
+        <div class="logo-strip">
+          <div class="tech-badge"><i class="devicon-wordpress-plain"></i><span>WordPress</span></div>
+          <div class="tech-badge"><i class="devicon-php-plain"></i><span>PHP</span></div>
+          <div class="tech-badge"><i class="devicon-html5-plain"></i><span>HTML5</span></div>
+          <div class="tech-badge"><i class="devicon-css3-plain"></i><span>CSS3</span></div>
+          <div class="tech-badge"><i class="devicon-javascript-plain"></i><span>JavaScript</span></div>
+          <div class="tech-badge"><i class="devicon-figma-plain"></i><span>Figma</span></div>
+          <div class="tech-badge"><i class="devicon-github-original"></i><span>GitHub</span></div>
+          <div class="tech-badge"><i class="devicon-google-plain"></i><span>Search Console</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="section container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">01 / Live Production Sites</span>
+          <h2>Featured Portfolio</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All (6)</button>
+          <button class="filter-btn" data-filter="custom-ui">Custom UI &amp; Motion</button>
+          <button class="filter-btn" data-filter="editorial">Editorial &amp; Travel</button>
+          <button class="filter-btn" data-filter="directory">Niche Guides &amp; SEO</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <!-- 1. SG Nomad Photographer -->
+        <article class="project-card tilt-card reveal" data-category="custom-ui">
+          <div class="tilt-glare"></div>
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">sgnomadphotographer.com</span>
+            </div>
+            <div class="browser-viewport" style="--fallback-grad: linear-gradient(135deg, #18181b, #27272a);">
+              <img src="./assets/img/sgnomad.jpg" alt="SG Nomad Photographer website preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="viewport-fallback"><span>SG Nomad Photographer</span><small>Camera HUD &amp; Smooth Scroll</small></div>
+              <span class="scroll-hint">Hover to pan preview</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <span class="project-type">Photography Portfolio</span>
+              <a href="https://sgnomadphotographer.com/" target="_blank" rel="noopener" class="live-pill">Live Site ↗</a>
+            </div>
+            <h3>SG Nomad Photographer</h3>
+            <p>
+              Full website revamp featuring a VARENO-inspired camera viewfinder HUD hero, live telemetry overlay, and custom PHP shortcodes.
+            </p>
+            <ul class="tag-list">
+              <li>WordPress</li>
+              <li>Custom PHP</li>
+              <li>Interactive JS</li>
+            </ul>
+            <div class="card-actions">
+              <button class="card-link" data-project="sgnomad">Case Study →</button>
+              <a href="https://sgnomadphotographer.com/" target="_blank" rel="noopener" class="visit-link">Visit URL ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Wander Bites Blog -->
+        <article class="project-card tilt-card reveal" data-category="editorial custom-ui">
+          <div class="tilt-glare"></div>
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">wanderbitesblog.com</span>
+            </div>
+            <div class="browser-viewport" style="--fallback-grad: linear-gradient(135deg, #7c2d12, #b45309);">
+              <img src="./assets/img/wanderbites.jpg" alt="Wander Bites Blog website preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="viewport-fallback"><span>Wander Bites</span><small>Food &amp; Travel Editorial</small></div>
+              <span class="scroll-hint">Hover to pan preview</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <span class="project-type">Culinary &amp; Travel Blog</span>
+              <a href="https://wanderbitesblog.com/" target="_blank" rel="noopener" class="live-pill">Live Site ↗</a>
+            </div>
+            <h3>Wander Bites</h3>
+            <p>
+              Editorial food and travel publication engineered with a custom expandable search header, highlighted search results, and dynamic archives.
+            </p>
+            <ul class="tag-list">
+              <li>WordPress</li>
+              <li>Custom Search PHP</li>
+              <li>UI Revamp</li>
+            </ul>
+            <div class="card-actions">
+              <button class="card-link" data-project="wanderbites">Case Study →</button>
+              <a href="https://wanderbitesblog.com/" target="_blank" rel="noopener" class="visit-link">Visit URL ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Anniversary Dinners SG -->
+        <article class="project-card tilt-card reveal" data-category="directory">
+          <div class="tilt-glare"></div>
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">anniversarydinners.sg</span>
+            </div>
+            <div class="browser-viewport" style="--fallback-grad: linear-gradient(135deg, #3b0764, #831843);">
+              <img src="./assets/img/anniversarydinners.jpg" alt="Anniversary Dinners SG website preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="viewport-fallback"><span>Anniversary Dinners SG</span><small>Romantic Dining Guide</small></div>
+              <span class="scroll-hint">Hover to pan preview</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <span class="project-type">Dining Directory</span>
+              <a href="https://anniversarydinners.sg/" target="_blank" rel="noopener" class="live-pill">Live Site ↗</a>
+            </div>
+            <h3>Anniversary Dinners SG</h3>
+            <p>
+              Curated Singapore dining guide built with custom category archive shortcodes, floating table-of-contents navigation, and mobile speed tuning.
+            </p>
+            <ul class="tag-list">
+              <li>WPCode Shortcodes</li>
+              <li>PageSpeed</li>
+              <li>GSC SEO</li>
+            </ul>
+            <div class="card-actions">
+              <button class="card-link" data-project="anniversary">Case Study →</button>
+              <a href="https://anniversarydinners.sg/" target="_blank" rel="noopener" class="visit-link">Visit URL ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Best Korean Food SG -->
+        <article class="project-card tilt-card reveal" data-category="directory">
+          <div class="tilt-glare"></div>
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">bestkoreanfood.sg</span>
+            </div>
+            <div class="browser-viewport" style="--fallback-grad: linear-gradient(135deg, #7f1d1d, #991b1b);">
+              <img src="./assets/img/bestkoreanfood.jpg" alt="Best Korean Food SG website preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="viewport-fallback"><span>Best Korean Food SG</span><small>Singapore K-Food Portal</small></div>
+              <span class="scroll-hint">Hover to pan preview</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <span class="project-type">Niche Food Portal</span>
+              <a href="https://bestkoreanfood.sg/" target="_blank" rel="noopener" class="live-pill">Live Site ↗</a>
+            </div>
+            <h3>Best Korean Food SG</h3>
+            <p>
+              Search-optimized culinary portal featuring modular PHP templates, sticky sidebar TOC navigation, and structured restaurant roundups.
+            </p>
+            <ul class="tag-list">
+              <li>WordPress</li>
+              <li>Custom PHP</li>
+              <li>Technical SEO</li>
+            </ul>
+            <div class="card-actions">
+              <button class="card-link" data-project="koreanfood">Case Study →</button>
+              <a href="https://bestkoreanfood.sg/" target="_blank" rel="noopener" class="visit-link">Visit URL ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. VivoCity Guide SG -->
+        <article class="project-card tilt-card reveal" data-category="directory editorial">
+          <div class="tilt-glare"></div>
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">vivocityguide.com.sg</span>
+            </div>
+            <div class="browser-viewport" style="--fallback-grad: linear-gradient(135deg, #064e3b, #0f766e);">
+              <img src="./assets/img/vivocityguide.jpg" alt="VivoCity Guide SG website preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="viewport-fallback"><span>VivoCity Guide SG</span><small>Mall &amp; Lifestyle Directory</small></div>
+              <span class="scroll-hint">Hover to pan preview</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <span class="project-type">Local Destination Guide</span>
+              <a href="https://vivocityguide.com.sg/" target="_blank" rel="noopener" class="live-pill">Live Site ↗</a>
+            </div>
+            <h3>VivoCity Guide SG</h3>
+            <p>
+              Dedicated retail and dining directory organizing stores, restaurants, and visitor tips for Singapore's largest shopping mall.
+            </p>
+            <ul class="tag-list">
+              <li>WordPress</li>
+              <li>Information Architecture</li>
+              <li>Local SEO</li>
+            </ul>
+            <div class="card-actions">
+              <button class="card-link" data-project="vivocity">Case Study →</button>
+              <a href="https://vivocityguide.com.sg/" target="_blank" rel="noopener" class="visit-link">Visit URL ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Where To Stay SG -->
+        <article class="project-card tilt-card reveal" data-category="directory editorial">
+          <div class="tilt-glare"></div>
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="browser-url">wheretostay.sg</span>
+            </div>
+            <div class="browser-viewport" style="--fallback-grad: linear-gradient(135deg, #1e3a8a, #1d4ed8);">
+              <img src="./assets/img/wheretostay.jpg" alt="Where To Stay SG website preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="viewport-fallback"><span>Where To Stay SG</span><small>Singapore Neighborhood &amp; Hotel Guide</small></div>
+              <span class="scroll-hint">Hover to pan preview</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div class="card-top">
+              <span class="project-type">Hospitality &amp; Travel Guide</span>
+              <a href="https://wheretostay.sg/" target="_blank" rel="noopener" class="live-pill">Live Site ↗</a>
+            </div>
+            <h3>Where To Stay SG</h3>
+            <p>
+              Accommodation and neighborhood comparison guide built for high readability, fast mobile rendering, and clear booking user journeys.
+            </p>
+            <ul class="tag-list">
+              <li>WordPress</li>
+              <li>Responsive UI</li>
+              <li>Core Web Vitals</li>
+            </ul>
+            <div class="card-actions">
+              <button class="card-link" data-project="wheretostay">Case Study →</button>
+              <a href="https://wheretostay.sg/" target="_blank" rel="noopener" class="visit-link">Visit URL ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="about-box reveal">
+        <div>
+          <span class="eyebrow">02 / Background</span>
+          <h2>Bridging clean visual craft with maintainable code.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            With a Bachelor of Science in Information Technology and hands-on experience spanning enterprise web design (including contract work on Trend Micro's Zero Day Initiative pages) and agency/freelance WordPress builds, I focus on sites that look sharp and perform reliably in production.
+          </p>
+          <p>
+            Whether building a custom PHP archive template from scratch or tuning Core Web Vitals across multi-site portfolios, every detail is structured for speed, clarity, and organic growth.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-card reveal">
+        <span class="eyebrow">03 / Next Steps</span>
+        <h2>Have a website or revamp in mind?</h2>
+        <p>Reach out for freelance web development, WordPress customization, or UI/SEO audits.</p>
+        <div class="contact-actions">
+          <a href="mailto:your.email@example.com" class="btn btn-primary">Send an Email</a>
+          <button class="btn btn-ghost" id="copyEmailBtn" data-email="your.email@example.com">Copy Email Address</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>© 2026 Mark Julian Ramos</span>
+    <span>Built &amp; hosted on GitHub Pages</span>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="eyebrow" id="modalCategory">Case Study</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalSummary"></p>
+      <div class="modal-highlights">
+        <h4>Key Deliverables</h4>
+        <ul id="modalList"></ul>
+      </div>
+      <div class="modal-footer">
+        <div class="tag-list" id="modalTags"></div>
+        <a href="#" id="modalLiveUrl" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Visit Live Site ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
