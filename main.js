@@ -76,14 +76,40 @@ filterBtns.forEach((btn) => {
   });
 });
 
-// 6. Case Study Modal Data for all 6 sites
+// 6. Case Study Modal Data (All 8 Sites)
 const caseStudies = {
+  mseaa: {
+    category: "Client Site · Alumni Association Portal",
+    title: "NTU MSEAA Alumni Portal",
+    url: "https://www.mseaa.org/",
+    summary:
+      "Web portal updates and component architecture for Nanyang Technological University's Materials Science & Engineering Alumni Association.",
+    deliverables: [
+      "Structured alumni statistics, Executive Committee (2025–2027) grid, and upcoming/past events showcase",
+      "Integrated Resources, Mentoring, and Fund Raising links with responsive image centering",
+      "Streamlined direct contact routing and newsletter/inquiry form layout"
+    ],
+    tags: ["Client Site", "HTML/CSS/JS", "Responsive UI"]
+  },
+  huplok: {
+    category: "Client Site · Restaurant & Heritage Brand",
+    title: "Hup Lok Singapore",
+    url: "https://www.huplok.sg/",
+    summary:
+      "Brand storytelling and local-search website for a three-generation Teochew sliced fish soup restaurant located at 725 Havelock Rd, Singapore.",
+    deliverables: [
+      "Heritage story sections with clear conversion CTAs for Menu, Order Takeout, and Reserve Now",
+      "Embedded Google Maps location, opening hours, and WhatsApp direct support link",
+      "Mobile-first readability, local SEO optimization, and Search Console verification"
+    ],
+    tags: ["Client Site", "Local SEO", "GSC", "Responsive UI"]
+  },
   sgnomad: {
     category: "Photography Portfolio & Custom UI",
     title: "SG Nomad Photographer",
     url: "https://sgnomadphotographer.com/",
     summary:
-      "Redesigned and built a custom photography portfolio using modular PHP shortcodes, camera viewfinder HUD overlays, and smooth scrolling.",
+      "Executed a full WordPress revamp featuring a camera viewfinder HUD hero, live telemetry overlay, and smooth scrolling interactions.",
     deliverables: [
       "Camera viewfinder HUD hero with mouse-tracking telemetry",
       "Custom site pre-loader and responsive Elementor/PHP header & footer architecture",
@@ -96,7 +122,7 @@ const caseStudies = {
     title: "Wander Bites",
     url: "https://wanderbitesblog.com/",
     summary:
-      "Built custom search navigation, interactive archive filtering, and editorial homepage layouts for a Singapore-focused culinary and travel blog.",
+      "Engineered an editorial food and travel blog in WordPress with a custom expandable search header, highlighted search results, and dynamic archives.",
     deliverables: [
       "Custom [wb_header] and [wb_archive] PHP shortcodes with expandable search",
       "Live keyword underlining across search results and mobile drawer navigation",
@@ -109,7 +135,7 @@ const caseStudies = {
     title: "Anniversary Dinners SG",
     url: "https://anniversarydinners.sg/",
     summary:
-      "Built and launched a romantic dining directory in Singapore with custom archive shortcodes, floating TOC navigation, and mobile Core Web Vitals optimization.",
+      "Built a curated Singapore dining directory using WPCode shortcodes, floating table-of-contents navigation, PageSpeed tuning, and Google Search Console SEO.",
     deliverables: [
       "Interactive category archive shortcode ([ad_archive_page]) and floating H2 sidebar TOC",
       "Mobile responsiveness fixes, custom pre-loader, and brand favicon integration",
@@ -122,7 +148,7 @@ const caseStudies = {
     title: "Best Korean Food SG",
     url: "https://bestkoreanfood.sg/",
     summary:
-      "Launched a dedicated Korean dining guide for Singapore with custom PHP shortcodes, structured editorial templates, and search indexing.",
+      "Developed a search-optimized culinary portal with modular PHP templates, sticky sidebar TOC navigation, and structured restaurant roundups built for technical SEO.",
     deliverables: [
       "Custom WordPress PHP shortcodes for article headers and curated restaurant lists",
       "Sticky H2 table-of-contents navigation for long-form dining guides",
@@ -135,7 +161,7 @@ const caseStudies = {
     title: "VivoCity Guide SG",
     url: "https://vivocityguide.com.sg/",
     summary:
-      "Structured a clean, fast-browsing directory covering stores, dining spots, and visitor guides for VivoCity Singapore.",
+      "Created a WordPress retail and dining directory organizing stores, restaurants, and visitor tips for Singapore's largest shopping mall with strong information architecture and local SEO.",
     deliverables: [
       "Clear category taxonomy for retail, dining, and family entertainment guides",
       "Responsive mobile-first reading layout for on-the-go mall visitors",
@@ -148,13 +174,13 @@ const caseStudies = {
     title: "Where To Stay SG",
     url: "https://wheretostay.sg/",
     summary:
-      "Developed a Singapore hotel and neighborhood guide designed to help travelers compare districts and accommodation options effortlessly.",
+      "Built a responsive accommodation and neighborhood comparison guide optimized for fast mobile rendering, high readability, and Core Web Vitals.",
     deliverables: [
       "Scannable district comparison layouts and structured hotel roundups",
       "Fast-loading image optimization and clean typography hierarchy",
       "Search-engineered content templates for high-intent travel queries"
     ],
-    tags: ["WordPress", "Responsive Design", "SEO"]
+    tags: ["WordPress", "Responsive Design", "Core Web Vitals"]
   }
 };
 
